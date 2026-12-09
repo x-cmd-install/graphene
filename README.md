@@ -57,31 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last60d | 2026-10-09 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-09 | 0 | 0 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-11 | 0 | 0 | 1 | 0 | 2 | 0 |
-| 360d | 2025-12-13 | 0 | 1 | 1 | 1 | 4 | 2 |
-| last720d | 2024-12-18 | 0 | 4 | 2 | 3 | 5 | 11 |
-
-## Distribution status
-
-Reported by **177** distros on [repology.org](https://repology.org/project/graphene). **146** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.10.8` | ✅ latest |
-| Debian 14 | `1.10.8` | ✅ latest |
-| Debian 13 | `1.10.8` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.10.8` | ✅ latest |
-| Ubuntu 24.04 LTS | `1.10.8` | ✅ latest |
-| Arch | `1.10.8` | ✅ latest |
-| Homebrew | `1.10.8` | ✅ latest |
-| Fedora rawhide | `1.10.8` | ✅ latest |
-| Nix unstable | `1.10.8` | ✅ latest |
-| Void | `1.10.8` | ✅ latest |
-| Alpine edge | `1.10.8` | ✅ latest |
-| openSUSE Tumbleweed | `1.10.8` | ✅ latest |
+| 30d | 2026-11-09 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last60d | 2026-10-10 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-10 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-12 | 0 | 0 | 1 | 0 | 2 | 0 |
+| 360d | 2025-12-14 | 0 | 1 | 1 | 1 | 4 | 2 |
+| last720d | 2024-12-19 | 0 | 4 | 2 | 3 | 5 | 11 |
 
 ## Improve this data
 
@@ -92,4 +73,4 @@ Install metadata for graphene lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T10:03:04Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T10:03:18Z._
