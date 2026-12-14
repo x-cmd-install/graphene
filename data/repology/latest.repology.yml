@@ -1,51 +1,71 @@
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: graphene
+- repo: pclinuxos
+  srcname: graphene
   visiblename: graphene
   version: 1.10.8
-  origversion: null
+  origversion: 1.10.8-1pclos2025
   status: newest
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: graphene
-  visiblename: graphene
-  version: 1.10.6
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: crux_37
-  subrepo: compat-32
-  srcname: graphene-32
-  visiblename: graphene-32
-  version: 1.10.8
-  origversion: null
-  status: newest
-  summary: A thin layer of graphic data types
-  maintainers:
-    - compat-32-ports@crux.nu
-- repo: crux_38
-  subrepo: opt
+  summary: Thin layer of types for graphic libraries
+  categories:
+    - System/Libraries
+- repo: nix_stable_25_11
   srcname: graphene
   visiblename: graphene
   version: 1.10.8
   origversion: null
   status: newest
-  summary: A thin layer of graphic data types
+  summary: Thin layer of graphic data types
   maintainers:
-    - tbier@posteo.de
-- repo: crux_38
-  subrepo: compat-32
-  srcname: graphene-32
-  visiblename: graphene-32
+    - jtojnar@gmail.com
+    - rjl931189261@126.com
+  licenses:
+    - MIT
+- repo: pld
+  srcname: graphene
+  visiblename: graphene
+  version: 1.10.8
+  origversion: 1.10.8-1
+  status: newest
+- repo: parrot
+  subrepo: parrot/main
+  srcname: graphene
+  binnames:
+    - libgraphene-1.0-0
+    - libgraphene-1.0-dev
+    - libgraphene-doc
+    - graphene-tests
+    - gir1.2-graphene-1.0
+  visiblename: graphene
+  version: 1.10.8
+  origversion: 1.10.8-5
+  status: newest
+  maintainers:
+    - pkg-gnome-maintainers@lists.alioth.debian.org
+    - bigon@debian.org
+    - jbicha@ubuntu.com
+  categories:
+    - misc
+- repo: nix_stable_25_05
+  srcname: graphene
+  visiblename: graphene
   version: 1.10.8
   origversion: null
   status: newest
-  summary: A thin layer of graphic data types
+  summary: Thin layer of graphic data types
   maintainers:
-    - compat-32-ports@crux.nu
+    - rjl931189261@126.com
+    - daniel@serbanescu.dk
+    - torhedinbronner@gmail.com
+    - jtojnar@gmail.com
+  licenses:
+    - MIT
+- repo: ptxdist
+  srcname: graphene
+  visiblename: graphene
+  version: 1.10.8
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: adelie_current
   subrepo: user
   srcname: graphene
@@ -127,6 +147,16 @@
     - oss@cogitri.dev
   licenses:
     - MIT
+- repo: termux
+  srcname: graphene
+  binname: graphene
+  visiblename: graphene
+  version: 1.10.8
+  origversion: null
+  status: newest
+  summary: A thin layer of graphic data types
+  maintainers:
+    - termux@github
 - repo: alpine_3_18
   subrepo: main
   srcname: graphene
@@ -388,21 +418,6 @@
     - pkg-gnome-maintainers@lists.alioth.debian.org
     - bigon@debian.org
     - jbicha@debian.org
-- repo: fedora_43
-  subrepo: release
-  srcname: mingw-graphene
-  binnames:
-    - mingw32-graphene
-    - mingw64-graphene
-  visiblename: mingw-graphene
-  version: 1.10.8
-  origversion: 1.10.8-8.fc43
-  status: newest
-  summary: Thin layer of types for graphic libraries
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: apertis_v2024
   subrepo: v2024/target
   srcname: graphene
@@ -494,6 +509,18 @@
   licenses:
     - MIT
 - repo: aur
+  srcname: graphene-git
+  binname: graphene-git
+  visiblename: graphene-git
+  version: 1.9.2.r1.g5263782
+  origversion: 1.9.2.r1.g5263782-1
+  status: rolling
+  summary: A thin layer of graphic data types
+  maintainers:
+    - fallback-mnt-aur@repology
+  licenses:
+    - MIT
+- repo: aur
   srcname: lib32-graphene
   binname: lib32-graphene
   visiblename: lib32-graphene
@@ -515,18 +542,6 @@
   summary: A thin layer of graphic data types (mingw-w64)
   maintainers:
     - lantw44@aur
-  licenses:
-    - MIT
-- repo: aur
-  srcname: graphene-git
-  binname: graphene-git
-  visiblename: graphene-git
-  version: 1.9.2.r1.g5263782
-  origversion: 1.9.2.r1.g5263782-1
-  status: rolling
-  summary: A thin layer of graphic data types
-  maintainers:
-    - fallback-mnt-aur@repology
   licenses:
     - MIT
 - repo: artix
@@ -692,6 +707,36 @@
   summary: A thin layer of graphic data types
   maintainers:
     - tbier@posteo.de
+- repo: crux_37
+  subrepo: compat-32
+  srcname: graphene-32
+  visiblename: graphene-32
+  version: 1.10.8
+  origversion: null
+  status: newest
+  summary: A thin layer of graphic data types
+  maintainers:
+    - compat-32-ports@crux.nu
+- repo: crux_38
+  subrepo: opt
+  srcname: graphene
+  visiblename: graphene
+  version: 1.10.8
+  origversion: null
+  status: newest
+  summary: A thin layer of graphic data types
+  maintainers:
+    - tbier@posteo.de
+- repo: crux_38
+  subrepo: compat-32
+  srcname: graphene-32
+  visiblename: graphene-32
+  version: 1.10.8
+  origversion: null
+  status: newest
+  summary: A thin layer of graphic data types
+  maintainers:
+    - compat-32-ports@crux.nu
 - repo: debian_11
   subrepo: bullseye/main
   srcname: graphene
@@ -926,6 +971,35 @@
     - MIT
   categories:
     - Unspecified
+- repo: nix_stable_24_11
+  srcname: graphene
+  visiblename: graphene
+  version: 1.10.8
+  origversion: null
+  status: newest
+  summary: Thin layer of graphic data types
+  maintainers:
+    - rjl931189261@126.com
+    - torhedinbronner@gmail.com
+    - jtojnar@gmail.com
+    - daniel@serbanescu.dk
+  licenses:
+    - MIT
+- repo: fedora_41
+  subrepo: updates
+  srcname: mingw-graphene
+  binnames:
+    - mingw32-graphene
+    - mingw64-graphene
+  visiblename: mingw-graphene
+  version: 1.10.8
+  origversion: 1.10.8-6.fc41
+  status: newest
+  summary: Thin layer of types for graphic libraries
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: fedora_41
   subrepo: release
   srcname: graphene
@@ -951,21 +1025,6 @@
   visiblename: mingw-graphene
   version: 1.10.8
   origversion: 1.10.8-5.fc41
-  status: newest
-  summary: Thin layer of types for graphic libraries
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
-- repo: fedora_41
-  subrepo: updates
-  srcname: mingw-graphene
-  binnames:
-    - mingw32-graphene
-    - mingw64-graphene
-  visiblename: mingw-graphene
-  version: 1.10.8
-  origversion: 1.10.8-6.fc41
   status: newest
   summary: Thin layer of types for graphic libraries
   licenses:
@@ -1013,6 +1072,21 @@
   visiblename: graphene
   version: 1.10.8
   origversion: 1.10.8-2.fc43
+  status: newest
+  summary: Thin layer of types for graphic libraries
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
+- repo: fedora_43
+  subrepo: release
+  srcname: mingw-graphene
+  binnames:
+    - mingw32-graphene
+    - mingw64-graphene
+  visiblename: mingw-graphene
+  version: 1.10.8
+  origversion: 1.10.8-8.fc43
   status: newest
   summary: Thin layer of types for graphic libraries
   licenses:
@@ -1128,25 +1202,6 @@
     - gnome@freebsd.org
   categories:
     - graphics
-- repo: openkylin_2_0
-  subrepo: nile-proposed/main
-  srcname: graphene
-  binnames:
-    - libgraphene-1.0-0
-    - libgraphene-1.0-dev
-    - libgraphene-doc
-    - graphene-tests
-    - gir1.2-graphene-1.0
-  visiblename: graphene
-  version: 1.10.8
-  origversion: 1.10.8-ok1
-  status: newest
-  maintainers:
-    - packaging@lists.openkylin.top
-    - bigon@debian.org
-    - jbicha@ubuntu.com
-  categories:
-    - libs
 - repo: freebsd
   srcname: graphics/linux-rl9-graphene
   binname: linux-rl9-graphene
@@ -1294,15 +1349,6 @@
     - MIT
   categories:
     - System/Libraries
-- repo: slackware_current
-  subrepo: slackware
-  binname: graphene
-  visiblename: graphene
-  version: 1.10.8
-  origversion: null
-  status: newest
-  maintainers:
-    - volkerdi@slackware.com
 - repo: mageia_cauldron
   subrepo: core/release
   srcname: graphene
@@ -1323,23 +1369,23 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: graphene
-  binname: graphene-docs
-  visiblename: graphene-docs
+  binname: graphene
+  visiblename: graphene
   version: 1.10.8
   origversion: 1.10.8-2
   status: newest
-  summary: Thin layer of graphic data types (documentation)
+  summary: Thin layer of graphic data types
   licenses:
     - MIT
 - repo: manjaro_stable
   subrepo: extra
   srcname: graphene
-  binname: graphene
-  visiblename: graphene
+  binname: graphene-docs
+  visiblename: graphene-docs
   version: 1.10.8
   origversion: 1.10.8-2
   status: newest
-  summary: Thin layer of graphic data types
+  summary: Thin layer of graphic data types (documentation)
   licenses:
     - MIT
 - repo: manjaro_testing
@@ -1367,23 +1413,23 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: graphene
-  binname: graphene-docs
-  visiblename: graphene-docs
-  version: 1.10.8
-  origversion: 1.10.8-2
-  status: newest
-  summary: Thin layer of graphic data types (documentation)
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: graphene
   binname: graphene
   visiblename: graphene
   version: 1.10.8
   origversion: 1.10.8-2
   status: newest
   summary: Thin layer of graphic data types
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: graphene
+  binname: graphene-docs
+  visiblename: graphene-docs
+  version: 1.10.8
+  origversion: 1.10.8-2
+  status: newest
+  summary: Thin layer of graphic data types (documentation)
   licenses:
     - MIT
 - repo: msys2_clang64
@@ -1439,46 +1485,6 @@
     - torhedinbronner@gmail.com
     - jtojnar@gmail.com
     - daniel@serbanescu.dk
-  licenses:
-    - MIT
-- repo: nix_stable_24_11
-  srcname: graphene
-  visiblename: graphene
-  version: 1.10.8
-  origversion: null
-  status: newest
-  summary: Thin layer of graphic data types
-  maintainers:
-    - rjl931189261@126.com
-    - torhedinbronner@gmail.com
-    - jtojnar@gmail.com
-    - daniel@serbanescu.dk
-  licenses:
-    - MIT
-- repo: nix_stable_25_05
-  srcname: graphene
-  visiblename: graphene
-  version: 1.10.8
-  origversion: null
-  status: newest
-  summary: Thin layer of graphic data types
-  maintainers:
-    - rjl931189261@126.com
-    - daniel@serbanescu.dk
-    - torhedinbronner@gmail.com
-    - jtojnar@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: graphene
-  visiblename: graphene
-  version: 1.10.8
-  origversion: null
-  status: newest
-  summary: Thin layer of graphic data types
-  maintainers:
-    - jtojnar@gmail.com
-    - rjl931189261@126.com
   licenses:
     - MIT
 - repo: nix_stable_26_05
@@ -1651,6 +1657,25 @@
   summary: Math classes for graphic libraries
   categories:
     - Desktop (GNOME)/Libraries
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: graphene
+  binnames:
+    - libgraphene-1.0-0
+    - libgraphene-1.0-dev
+    - libgraphene-doc
+    - graphene-tests
+    - gir1.2-graphene-1.0
+  visiblename: graphene
+  version: 1.10.8
+  origversion: 1.10.8-5
+  status: newest
+  maintainers:
+    - pkg-gnome-maintainers@lists.alioth.debian.org
+    - bigon@debian.org
+    - jbicha@ubuntu.com
+  categories:
+    - misc
 - repo: openkylin_1_0
   subrepo: yangtze/main
   srcname: graphene
@@ -1689,15 +1714,25 @@
     - jbicha@ubuntu.com
   categories:
     - libs
-- repo: slackware64_15_0
-  subrepo: slackware64
-  binname: graphene
+- repo: openkylin_2_0
+  subrepo: nile-proposed/main
+  srcname: graphene
+  binnames:
+    - libgraphene-1.0-0
+    - libgraphene-1.0-dev
+    - libgraphene-doc
+    - graphene-tests
+    - gir1.2-graphene-1.0
   visiblename: graphene
-  version: 1.10.6
-  origversion: null
-  status: outdated
+  version: 1.10.8
+  origversion: 1.10.8-ok1
+  status: newest
   maintainers:
-    - volkerdi@slackware.com
+    - packaging@lists.openkylin.top
+    - bigon@debian.org
+    - jbicha@ubuntu.com
+  categories:
+    - libs
 - repo: openkylin_3_0
   subrepo: huanghe/main
   srcname: graphene
@@ -1873,53 +1908,6 @@
     - jbicha@debian.org
   categories:
     - misc
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: graphene
-  binnames:
-    - libgraphene-1.0-0
-    - libgraphene-1.0-dev
-    - libgraphene-doc
-    - graphene-tests
-    - gir1.2-graphene-1.0
-  visiblename: graphene
-  version: 1.10.8
-  origversion: 1.10.8-5
-  status: newest
-  maintainers:
-    - pkg-gnome-maintainers@lists.alioth.debian.org
-    - bigon@debian.org
-    - jbicha@ubuntu.com
-  categories:
-    - misc
-- repo: parrot
-  subrepo: parrot/main
-  srcname: graphene
-  binnames:
-    - libgraphene-1.0-0
-    - libgraphene-1.0-dev
-    - libgraphene-doc
-    - graphene-tests
-    - gir1.2-graphene-1.0
-  visiblename: graphene
-  version: 1.10.8
-  origversion: 1.10.8-5
-  status: newest
-  maintainers:
-    - pkg-gnome-maintainers@lists.alioth.debian.org
-    - bigon@debian.org
-    - jbicha@ubuntu.com
-  categories:
-    - misc
-- repo: pclinuxos
-  srcname: graphene
-  visiblename: graphene
-  version: 1.10.8
-  origversion: 1.10.8-1pclos2025
-  status: newest
-  summary: Thin layer of types for graphic libraries
-  categories:
-    - System/Libraries
 - repo: pisi_main
   subrepo: main
   srcname: multimedia/video/graphene
@@ -1970,20 +1958,6 @@
     - prlw1@cam.ac.uk
   categories:
     - graphics
-- repo: pld
-  srcname: graphene
-  visiblename: graphene
-  version: 1.10.8
-  origversion: 1.10.8-1
-  status: newest
-- repo: ptxdist
-  srcname: graphene
-  visiblename: graphene
-  version: 1.10.8
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: pureos_byzantium
   subrepo: byzantium/main
   srcname: graphene
@@ -2162,6 +2136,42 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
+- repo: slackware_current
+  subrepo: slackware
+  binname: graphene
+  visiblename: graphene
+  version: 1.10.8
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_15_0
+  subrepo: slackware64
+  binname: graphene
+  visiblename: graphene
+  version: 1.10.6
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: graphene
+  visiblename: graphene
+  version: 1.10.8
+  origversion: null
+  status: newest
+  maintainers:
+    - volkerdi@slackware.com
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: graphene
+  visiblename: graphene
+  version: 1.10.6
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
 - repo: solus
   srcname: graphene
   binname: graphene
@@ -2271,16 +2281,6 @@
     - MIT
   categories:
     - extra/desktop/gnome
-- repo: termux
-  srcname: graphene
-  binname: graphene
-  visiblename: graphene
-  version: 1.10.8
-  origversion: null
-  status: newest
-  summary: A thin layer of graphic data types
-  maintainers:
-    - termux@github
 - repo: ubuntu_18_04
   subrepo: bionic/main
   srcname: graphene
@@ -2492,7 +2492,7 @@
   version: 1.10.8
   origversion: 1.10.8-1
   status: newest
-  summary: A thin layer of graphic data types
+  summary: Thin layer of graphic data types
   maintainers:
     - wonkru-dev@proton.me
 - repo: xrepo
